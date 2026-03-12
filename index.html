@@ -1,14 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Analysis</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <h1>Stock Analysis</h1>
+    </header>
+    <main>
+        <section id="stock-input-section">
+            <input type="text" id="stock-symbol" placeholder="Enter Stock Symbol (e.g., AAPL)">
+            <button id="analyze-button">Analyze</button>
+        </section>
+        <section id="analysis-result"></section>
+        <section id="financial-statements"></section>
+    </main>
+    <script src="main.js"></script>
 </body>
 </html>
